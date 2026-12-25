@@ -1,11 +1,8 @@
 {
   "name": "nodebb-plugin-opencc",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "description": "A NodeBB plugin to translate between Traditional and Simplified Chinese",
   "main": "opencc.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/mudkipme/nodebb-plugin-opencc.git"
@@ -19,8 +16,17 @@
     "url": "https://github.com/mudkipme/nodebb-plugin-opencc/issues"
   },
   "homepage": "https://github.com/mudkipme/nodebb-plugin-opencc#readme",
-  "dependencies": {},
   "nbbpm": {
-    "compatibility": "^1.0.0"
+    "compatibility": "^4.17.3"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "opencc-js": "1.4.2",
+    "parse5": "8.1.1"
   }
 }

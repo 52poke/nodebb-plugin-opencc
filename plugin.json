@@ -1,21 +1,21 @@
 {
-    "library": "opencc.js",
-    "staticDirs": {
-        "static": "./static"
+  "id": "nodebb-plugin-opencc",
+  "hooks": [
+    {
+      "hook": "filter:middleware.render",
+      "method": "render"
     },
-    "scripts": [
-        "static/lib/lodash.js",
-        "static/lib/opencc.js",
-        "static/lib/loader.js"
-    ],
-    "hooks": [
-        {
-            "hook": "filter:middleware.render",
-            "method": "render"
-        },
-        {
-            "hook": "filter:middleware.renderHeader",
-            "method": "renderHeaderFooter"
-        }
-    ]
+    {
+      "hook": "filter:middleware.renderHeader",
+      "method": "header"
+    },
+    {
+      "hook": "filter:topics.addPostData",
+      "method": "socket"
+    },
+    {
+      "hook": "filter:topics.get",
+      "method": "socket"
+    }
+  ]
 }
